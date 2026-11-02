@@ -18,4 +18,17 @@
       path="vendor/lieppos"
       name="android_vendor_lieppos"
       revision="main" />
+
+  <!--
+    NFC Lab application. Building it also requires applying the pinned
+    packages/modules/Nfc patch from the device repository, using the
+    documented integrate.py step in device/ulefone/gq5012bf1/nfc-lab/.
+    The lab work is currently on unpushed local commits, so a fresh sync of
+    main does not yet contain it; see that directory's README for the exact
+    commands, pinned revision and limitations.
+  -->
+  <project
+      path="packages/apps/LieppOSNfcLab"
+      name="NFC-ESP32-Android"
+      revision="main" />
 </manifest>
